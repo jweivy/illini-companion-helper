@@ -11,9 +11,9 @@ There are two ways. Both set up the same helper.
 ### Download it
 
 1. Download [**illini-companion-helper.dmg**](https://github.com/jweivy/illini-companion-helper/releases/latest/download/illini-companion-helper.dmg) and open it. A window opens.
-2. In that window, double-click **Install Illini Companion Helper**. macOS says it can't check it, because the helper isn't from the App Store. Click **Done**.
-3. Open **System Settings**, then **Privacy & Security**. Near the bottom, click **Open Anyway** and confirm.
-4. Double-click the installer once more and choose **Open**. A window says "All set."
+2. In that window, drag **Illini Companion Helper** onto the **Applications** folder.
+3. Open **Illini Companion Helper** from Applications. macOS says it can't check it, because the helper isn't from the App Store. Click **Done**.
+4. Open **System Settings**, then **Privacy & Security**. Near the bottom, click **Open Anyway**, then **Open**. A message says "All set."
 
 ### Or paste one line into Terminal
 
@@ -38,14 +38,14 @@ In the extension, open Settings → Other apps and turn on **Share with apps on 
 
 ## Permissions and privacy
 
-- If you download it, macOS asks you to approve the installer once (steps 2 to 4), because the helper is not signed with an Apple developer account. The Terminal line is not asked.
+- If you download it, macOS asks you to approve the app once (steps 3 and 4), because the helper is not signed with an Apple developer account. The Terminal line is not asked.
 - Chrome asks once to let the extension talk to the helper, when you turn sharing on.
 - The helper never uploads your list. An app you ask about it, such as Claude, may send what it reads to its own servers under that app's own privacy policy.
 - It asks for no password and reads nothing but the list the extension hands it.
 
 ## Remove it
 
-Double-click **Uninstall Illini Companion Helper** in the same window as the installer. If macOS blocks it, approve it with Open Anyway, as you did for the installer. Or in Terminal:
+Open **Illini Companion Helper** again and choose **Remove**, then move the app to the Trash. Or in Terminal:
 
 ```sh
 "$HOME/Library/Application Support/Illini Companion/illini-helper" uninstall
